@@ -1330,8 +1330,9 @@ Table: Program default number of radial and angular shells empirically determine
 | fine    | 123     | 770     |
 | xfine   | 125     | 1454    |
 | huge    | 300     | 1454    |
-
- 
+   
+<br>
+  
 Table: Program default number of radial and angular shells empirically determined for Row 3 atoms (K &rarr; Br) to reach the desired accuracies.
 
 | Keyword | Radial  | Angular |
@@ -1342,7 +1343,8 @@ Table: Program default number of radial and angular shells empirically determine
 | fine    | 130     | 974     |
 | xfine   | 160     | 1454    |
 | huge    | 400     | 1454    |
-  
+   
+<br>
   
 Table: Program default number of radial and angular shells empirically determined for Row 4 atoms (Rb &rarr; I) to reach the desired accuracies.
  
