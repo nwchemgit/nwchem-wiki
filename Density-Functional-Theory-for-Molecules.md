@@ -1310,8 +1310,9 @@ accuracy. Note, differing atom types in a given molecular system will
 most likely have differing associated numerical grids. The intent is to
 generate the desired energy accuracy (at the expense of speed of the calculation).
 
+  
 <div align="center">
-
+  
 | Keyword | Radial | Angular |
 | ------- | ------ | ------- |
 | xcoarse | 21     | 194     |
@@ -1319,12 +1320,14 @@ generate the desired energy accuracy (at the expense of speed of the calculation
 | medium  | 49     | 434     |
 | fine    | 70     | 590     |
 | xfine   | 100    | 1202    |
-
+  
 </div>
-
+   
 <p align="center"><em>Table 1: Program default number of radial and angular shells empirically
 determined for Row 1 atoms (Li &rarr; F) to reach the desired accuracies.</em></p>
-   
+
+
+    
 <div align="center">
 
 | Keyword | Radial  | Angular |
