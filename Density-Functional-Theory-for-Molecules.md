@@ -412,11 +412,9 @@ where
 
 ## XC Functionals Summary
 
-Table: Available Exchange (X) and Correlation (C) functionals. GGA is
-the Generalized Gradient Approximation, and Meta refers to Meta-GGAs.
-The column 2nd refers to second derivatives of the energy with respect
-to nuclear position.  
+Table: Available Exchange (X) and Correlation (C) functionals. GGA is the Generalized Gradient Approximation, and Meta refers to Meta-GGAs. The column 2nd refers to second derivatives of the energy with respect to nuclear position.  
 
+  
 | Keyword     | X  | C  | GGA | Meta | Hybr. | 2nd | Ref.   |
 |-------------|----|----|-----|------|-------|-----|--------|
 | slater      | *  |    |     |      |       | Y   |  [@slater1972,@slater1974]   |
