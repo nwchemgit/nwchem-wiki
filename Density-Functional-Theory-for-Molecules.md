@@ -1318,6 +1318,7 @@ Table: Program default number of radial and angular shells empirically determine
 | fine    | 70     | 590     |
 | xfine   | 100    | 1202    |
    
+<br>
   
 Table: Program default number of radial and angular shells empirically determined for Row 2 atoms (Na &rarr; Cl) to reach the desired accuracies.
 
