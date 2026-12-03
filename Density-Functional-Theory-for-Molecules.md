@@ -557,7 +557,7 @@ calculated self-consistently and geometry is optimized using the
 analytical gradients.
 
 (For more information on metaGGAs, see Kurth et al 1999 [@kurth1999]
- for a brief description of meta-GGAs,
+ for a brief description ofm eta-GGAs,
 and citations 14-27 therein for thorough background)
 
 Note: both TPSS and PKZB correlation require the PBE GGA CORRELATION
@@ -1307,9 +1307,11 @@ depending on the row it is in (in the periodic table) and the desired
 accuracy. Note, differing atom types in a given molecular system will
 most likely have differing associated numerical grids. The intent is to
 generate the desired energy accuracy (at the expense of speed of the calculation).
-  
-<br>
 
+Table: Program default number of radial and angular shells empirically
+determined for Row 1 atoms (Li &rarr; F) to reach the desired accuracies. 
+
+  
 | Keyword | Radial | Angular |
 | ------- | ------ | ------- |
 | xcoarse | 21     | 194     |
@@ -1318,8 +1320,6 @@ generate the desired energy accuracy (at the expense of speed of the calculation
 | fine    | 70     | 590     |
 | xfine   | 100    | 1202    |
    
-Table 1: Program default number of radial and angular shells empirically
-determined for Row 1 atoms (Li &rarr; F) to reach the desired accuracies. 
  
 <br>
   
