@@ -1310,6 +1310,7 @@ accuracy. Note, differing atom types in a given molecular system will
 most likely have differing associated numerical grids. The intent is to
 generate the desired energy accuracy (at the expense of speed of the calculation).
 
+<div align="center">
 
 | Keyword | Radial | Angular |
 | ------- | ------ | ------- |
@@ -1319,11 +1320,12 @@ generate the desired energy accuracy (at the expense of speed of the calculation
 | fine    | 70     | 590     |
 | xfine   | 100    | 1202    |
 
+</div>
 
-Program default number of radial and angular shells empirically
-determined for Row 1 atoms (Li &rarr; F) to reach the desired
-accuracies.
-
+<p align="center"><em>Table 1: Program default number of radial and angular shells empirically
+determined for Row 1 atoms (Li &rarr; F) to reach the desired accuracies.</em></p>
+   
+<div align="center">
 
 | Keyword | Radial  | Angular |
 | ------- | ------- | ------- |
@@ -1334,11 +1336,12 @@ accuracies.
 | xfine   | 125     | 1454    |
 | huge    | 300     | 1454    |
 
+</div>
 
-Program default number of radial and angular shells empirically
-determined for Row 2 atoms (Na &rarr; Cl) to reach the desired
-accuracies.
+<p align="center"><em>Table 2: Program default number of radial and angular shells empirically
+determined for Row 2 atoms (Na &rarr; Cl) to reach the desired accuracies.</em></p>
 
+<div align="center">
 
 | Keyword | Radial  | Angular |
 | ------- | ------- | ------- |
@@ -1350,10 +1353,12 @@ accuracies.
 | huge    | 400     | 1454    |
 
 
-Program default number of radial and angular shells empirically
-determined for Row 3 atoms (K &rarr; Br) to reach the desired
-accuracies.
+</div>
 
+<p align="center"><em>Table 3: Program default number of radial and angular shells empirically
+determined for Row 3 atoms (K &rarr; Br) to reach the desired accuracies.</em></p>
+
+<div align="center">
 
 | Keyword | Radial  | Angular |
 | ------- | ------- | ------- |
@@ -1364,10 +1369,10 @@ accuracies.
 | xfine   | 205     | 1454    |
 | huge    | 400     | 1454    |
 
+</div>
 
-Program default number of radial and angular shells empirically
-determined for Row 4 atoms (Rb &rarr; I) to reach the desired
-accuracies.
+<p align="center"><em>Table 4: Program default number of radial and angular shells empirically
+determined for Row 4 atoms (Rb &rarr; I) to reach the desired accuracies.</em></p>
 
 ### Angular grids
 
