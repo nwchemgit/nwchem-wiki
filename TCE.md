@@ -1907,8 +1907,8 @@ Each keyword accepts a list of frequencies. If none is given, the pairs
 (`afreq`, `bfreq`) are used as the optical frequencies &omega;<sub>1</sub>,
 &omega;<sub>2</sub> of &beta;(-&omega;<sub>1</sub>-&omega;<sub>2</sub>;&omega;<sub>1</sub>,&omega;<sub>2</sub>).
 The first-order amplitudes and &Lambda; multipliers are solved at each
-frequency involved. For HF/cc-pVDZ, the static, SHG, EOPE and
-optical-rectification tensors agree with DALTON to about 1e-7.
+frequency involved. For HF and H2O in aug-cc-pVDZ, the static, SHG, EOPE and
+optical-rectification tensors agree with both DALTON and CFOUR to better than 1e-6 relative.
 
 Dynamic &beta; was not correct in earlier versions: only the static
 (zero-frequency) tensor was reliable.
