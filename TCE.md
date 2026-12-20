@@ -1908,7 +1908,7 @@ Each keyword accepts a list of frequencies. If none is given, the pairs
 &omega;<sub>2</sub> of &beta;(-&omega;<sub>1</sub>-&omega;<sub>2</sub>;&omega;<sub>1</sub>,&omega;<sub>2</sub>).
 The first-order amplitudes and &Lambda; multipliers are solved at each
 frequency involved. For HF/cc-pVDZ, the static, SHG, EOPE and
-optical-rectification tensors agree with DALTON and CFOUR to about 1e-7.
+optical-rectification tensors agree with DALTON to about 1e-7.
 
 Dynamic &beta; was not correct in earlier versions: only the static
 (zero-frequency) tensor was reliable.
