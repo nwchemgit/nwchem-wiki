@@ -1888,6 +1888,34 @@ computationally efficient (the initial guess for subsequent responses is
 the previously converged value) and mitigates starting from a zero
 vector for the response amplitudes.
 
+### Dipole hyperpolarizability
+
+The CCSD quadratic response (the first dipole hyperpolarizability
+&beta;) is evaluated when both `lineresp` and `leftresp` are true. The
+default is the static tensor. Dynamic hyperpolarizabilities are selected
+with one of the following keywords (frequencies in atomic units; 0.0
+gives the static tensor):
+
+```
+set tce:leftresp T
+set tce:shgfreq  <double precision w>   # beta(-2w;w,w): second-harmonic generation
+set tce:eopefreq <double precision w>   # beta(-w;w,0): electro-optic Pockels effect
+set tce:orfreq   <double precision w>   # beta(0;w,-w): optical rectification
+```
+
+Each keyword accepts a list of frequencies. If none is given, the pairs
+(`afreq`, `bfreq`) are used as the optical frequencies &omega;<sub>1</sub>,
+&omega;<sub>2</sub> of &beta;(-&omega;<sub>1</sub>-&omega;<sub>2</sub>;&omega;<sub>1</sub>,&omega;<sub>2</sub>).
+The first-order amplitudes and &Lambda; multipliers are solved at each
+frequency involved. For HF and H2O in aug-cc-pVDZ, the static, SHG, EOPE and
+optical-rectification tensors agree with both DALTON and CFOUR to better than 1e-6 relative.
+
+Dynamic &beta; was not correct in earlier versions: only the static
+(zero-frequency) tensor was reliable.
+
+The CCSDT hyperpolarizability is implemented for static fields only; a
+nonzero `afreq` together with `leftresp` for CCSDT stops with an error.
+
 ### Examples
 
 This example runs in-core on a large workstation.
